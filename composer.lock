@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fc3df7a80015b31304c98c36f75628c2",
+    "content-hash": "48933c28a5d723a5cafb30f8b988e278",
     "packages": [
         {
             "name": "nikic/php-parser",
