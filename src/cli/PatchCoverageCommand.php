@@ -30,7 +30,9 @@ use function str_starts_with;
 use function substr;
 use DateTimeImmutable;
 use SebastianBergmann\CodeCoverage\Exception as CodeCoverageException;
+use SebastianBergmann\CodeCoverage\Serialization\FileCouldNotBeReadException;
 use SebastianBergmann\CodeCoverage\Serialization\Unserializer;
+use SebastianBergmann\CodeCoverage\Serialization\VersionMismatchException;
 
 /**
  * @phpstan-import-type ChangedLinesType from PatchParser
@@ -61,6 +63,10 @@ final class PatchCoverageCommand implements Command
 
         try {
             $data = (new Unserializer)->unserialize($arguments->coverage());
+        } catch (FileCouldNotBeReadException|VersionMismatchException $e) {
+            print ((new SerializationFormatMismatch)->explain([$arguments->coverage()]) ?? $e->getMessage()) . PHP_EOL;
+
+            return 255;
             // @codeCoverageIgnoreStart
         } catch (CodeCoverageException $e) {
             print $e->getMessage() . PHP_EOL;

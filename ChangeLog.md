@@ -2,6 +2,12 @@
 
 All notable changes in PHPCOV are documented in this file using the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## [13.3.1] - 2026-MM-DD
+
+### Changed
+
+* `phpcov merge` and `phpcov patch-coverage` explain why code coverage data that was written using another serialization format cannot be read: the message names the files, the versions of phpunit/php-code-coverage that write their serialization format, and the versions of phpcov that read it. This includes files that were written by phpunit/php-code-coverage 14.1.2 or older, which do not contain serialization format information. Before, only the two serialization formats were reported, and the files were not named
+
 ## [13.3.0] - 2026-12-04
 
 ### Added
@@ -224,6 +230,7 @@ All notable changes in PHPCOV are documented in this file using the [Keep a CHAN
 
 * Removed support for PHP versions older than PHP 7.2
 
+[13.3.1]: https://github.com/sebastianbergmann/phpcov/compare/13.3.0...main
 [13.3.0]: https://github.com/sebastianbergmann/phpcov/compare/13.2.1...13.3.0
 [13.2.1]: https://github.com/sebastianbergmann/phpcov/compare/13.2.0...13.2.1
 [13.2.0]: https://github.com/sebastianbergmann/phpcov/compare/13.1.1...13.2.0

@@ -18,8 +18,10 @@ use function realpath;
 use SebastianBergmann\CodeCoverage\Exception as CodeCoverageException;
 use SebastianBergmann\CodeCoverage\Report\Facade as ReportFacade;
 use SebastianBergmann\CodeCoverage\Report\Thresholds;
+use SebastianBergmann\CodeCoverage\Serialization\FileCouldNotBeReadException;
 use SebastianBergmann\CodeCoverage\Serialization\Merger as CoverageMerger;
 use SebastianBergmann\CodeCoverage\Serialization\Serializer;
+use SebastianBergmann\CodeCoverage\Serialization\VersionMismatchException;
 use SebastianBergmann\FileIterator\Facade;
 
 final class MergeCommand implements Command
@@ -66,6 +68,10 @@ final class MergeCommand implements Command
                 $arguments->requireMatchingBasePaths(),
                 $arguments->requireMatchingGranularity(),
             );
+        } catch (FileCouldNotBeReadException|VersionMismatchException $e) {
+            print ((new SerializationFormatMismatch)->explain($files) ?? $e->getMessage()) . PHP_EOL;
+
+            return 255;
             // @codeCoverageIgnoreStart
         } catch (CodeCoverageException $e) {
             print $e->getMessage() . PHP_EOL;
