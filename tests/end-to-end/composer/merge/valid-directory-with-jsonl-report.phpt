@@ -38,6 +38,7 @@ int(0)
     "generatedAt": "%s",
     "sourceRoot": "%s",
     "branchCoverage": false,
+    "gapsOnly": false,
     "files": 2,
     "executableLines": 3,
     "executedLines": 2
