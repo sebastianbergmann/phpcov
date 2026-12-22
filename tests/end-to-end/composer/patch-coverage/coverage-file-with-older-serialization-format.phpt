@@ -5,7 +5,7 @@ phpcov patch-coverage with coverage file that was written using an older seriali
 require __DIR__ . '/../../../../vendor/autoload.php';
 
 $tmp = tempnam(sys_get_temp_dir(), __FILE__);
-file_put_contents($tmp, '<?php // phpunit/php-code-coverage serialization format 4' . PHP_EOL . 'return [];');
+file_put_contents($tmp, '<?php // phpunit/php-code-coverage serialization format 5' . PHP_EOL . 'return [];');
 
 $_SERVER['argv'][1] = 'patch-coverage';
 $_SERVER['argv'][2] = $tmp;
@@ -17,9 +17,9 @@ unlink($tmp);
 --EXPECTF--
 phpcov %s by Sebastian Bergmann.
 
-The file cannot be read by phpcov %s, which reads serialization format 5 (phpunit/php-code-coverage 14.6.0 and newer).
+The file cannot be read by phpcov %s, which reads serialization format 6 (phpunit/php-code-coverage 14.7.0 and newer).
 
-Serialization format 4, written by phpunit/php-code-coverage 14.3.5 or newer, but older than 14.6.0:
+Serialization format 5, written by phpunit/php-code-coverage 14.6.0 or newer, but older than 14.7.0:
   %s
-Use phpcov 13.1.1 to 13.2.1 for this file, or collect code coverage with a version of phpunit/php-code-coverage that writes serialization format 5.
+Use phpcov 13.3.0 to 13.3.1 for this file, or collect code coverage with a version of phpunit/php-code-coverage that writes serialization format 6.
 int(255)

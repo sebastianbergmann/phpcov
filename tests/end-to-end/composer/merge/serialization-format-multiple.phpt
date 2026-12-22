@@ -27,14 +27,14 @@ rmdir($covDir);
 --EXPECTF--
 phpcov %s by Sebastian Bergmann.
 
-3 of 3 files cannot be read by phpcov %s, which reads serialization format 5 (phpunit/php-code-coverage 14.6.0 and newer).
+3 of 3 files cannot be read by phpcov %s, which reads serialization format 6 (phpunit/php-code-coverage 14.7.0 and newer).
 
 Serialization format 3, written by phpunit/php-code-coverage 14.3.0 or newer, but older than 14.3.5:
   %sb.cov
-Use phpcov 13.1.0 for this file, or collect code coverage with a version of phpunit/php-code-coverage that writes serialization format 5.
+Use phpcov 13.1.0 for this file, or collect code coverage with a version of phpunit/php-code-coverage that writes serialization format 6.
 
 Serialization format 4, written by phpunit/php-code-coverage 14.3.5 or newer, but older than 14.6.0:
   %sa.cov
   %sc.cov
-Use phpcov 13.1.1 to 13.2.1 for these files, or collect code coverage with a version of phpunit/php-code-coverage that writes serialization format 5.
+Use phpcov 13.1.1 to 13.2.1 for these files, or collect code coverage with a version of phpunit/php-code-coverage that writes serialization format 6.
 int(255)

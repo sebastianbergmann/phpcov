@@ -14,7 +14,7 @@ mkdir($covDir);
     ),
 );
 
-file_put_contents($covDir . '/older.cov', '<?php // phpunit/php-code-coverage serialization format 4' . PHP_EOL . 'return [];');
+file_put_contents($covDir . '/older.cov', '<?php // phpunit/php-code-coverage serialization format 5' . PHP_EOL . 'return [];');
 
 $tmp = tempnam(sys_get_temp_dir(), __FILE__);
 
@@ -32,9 +32,9 @@ rmdir($covDir);
 --EXPECTF--
 phpcov %s by Sebastian Bergmann.
 
-1 of 2 files cannot be read by phpcov %s, which reads serialization format 5 (phpunit/php-code-coverage 14.6.0 and newer).
+1 of 2 files cannot be read by phpcov %s, which reads serialization format 6 (phpunit/php-code-coverage 14.7.0 and newer).
 
-Serialization format 4, written by phpunit/php-code-coverage 14.3.5 or newer, but older than 14.6.0:
+Serialization format 5, written by phpunit/php-code-coverage 14.6.0 or newer, but older than 14.7.0:
   %solder.cov
-Use phpcov 13.1.1 to 13.2.1 for this file, or collect code coverage with a version of phpunit/php-code-coverage that writes serialization format 5.
+Use phpcov 13.3.0 to 13.3.1 for this file, or collect code coverage with a version of phpunit/php-code-coverage that writes serialization format 6.
 int(255)

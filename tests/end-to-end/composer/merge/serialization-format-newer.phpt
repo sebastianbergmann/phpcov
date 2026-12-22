@@ -25,7 +25,7 @@ rmdir($covDir);
 --EXPECTF--
 phpcov %s by Sebastian Bergmann.
 
-The file cannot be read by phpcov %s, which reads serialization format 5 (phpunit/php-code-coverage 14.6.0 and newer).
+The file cannot be read by phpcov %s, which reads serialization format 6 (phpunit/php-code-coverage 14.7.0 and newer).
 
 Serialization format 999, which is newer than the formats this version of phpcov knows:
   %snewer.cov

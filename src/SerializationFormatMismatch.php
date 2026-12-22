@@ -50,7 +50,8 @@ final class SerializationFormatMismatch
         1 => ['phpCodeCoverage' => '14.1.3', 'phpcov' => ['13.0.1', '13.0.1']],
         3 => ['phpCodeCoverage' => '14.3.0', 'phpcov' => ['13.1.0', '13.1.0']],
         4 => ['phpCodeCoverage' => '14.3.5', 'phpcov' => ['13.1.1', '13.2.1']],
-        5 => ['phpCodeCoverage' => '14.6.0', 'phpcov' => ['13.3.0', null]],
+        5 => ['phpCodeCoverage' => '14.6.0', 'phpcov' => ['13.3.0', '13.3.1']],
+        6 => ['phpCodeCoverage' => '14.7.0', 'phpcov' => ['13.3.2', null]],
     ];
 
     /**
