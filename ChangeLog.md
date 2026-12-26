@@ -2,7 +2,7 @@
 
 All notable changes in PHPCOV are documented in this file using the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
-## [13.3.2] - 2026-MM-DD
+## [13.3.2] - 2026-12-26
 
 ### Fixed
 
@@ -236,7 +236,7 @@ All notable changes in PHPCOV are documented in this file using the [Keep a CHAN
 
 * Removed support for PHP versions older than PHP 7.2
 
-[13.3.2]: https://github.com/sebastianbergmann/phpcov/compare/13.3.1...main
+[13.3.2]: https://github.com/sebastianbergmann/phpcov/compare/13.3.1...13.3.2
 [13.3.1]: https://github.com/sebastianbergmann/phpcov/compare/13.3.0...13.3.1
 [13.3.0]: https://github.com/sebastianbergmann/phpcov/compare/13.2.1...13.3.0
 [13.2.1]: https://github.com/sebastianbergmann/phpcov/compare/13.2.0...13.2.1
